@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner.png" alt="ECU Monitor banner" width="100%"></p>
+
 <h1 align="center">Software-Based IoT ECU Monitoring and Fault Alert System</h1>
 
 <p align="center">

@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="ECU Monitor banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e1117"/>
+      <stop offset="1" stop-color="#1a1f2b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.72" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#4da3ff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#4da3ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#4da3ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="trace" gradientUnits="userSpaceOnUse" x1="760" y1="0" x2="1130" y2="0">
+      <stop offset="0" stop-color="#4da3ff" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#4da3ff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#4da3ff" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34507a"/>
+      <stop offset="1" stop-color="#1f2d47"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9fd0ff" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#4da3ff" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fde68a" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fde68a" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="arches">
+      <rect x="-10" y="-10" width="450" height="170" fill="#fff"/>
+      <circle cx="95" cy="110" r="42" fill="#000"/>
+      <circle cx="325" cy="110" r="42" fill="#000"/>
+    </mask>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+
+  <!-- background -->
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+  <rect width="1280" height="640" fill="url(#glow)"/>
+
+  <!-- faint MQTT node network -->
+  <g stroke="#4da3ff" stroke-opacity="0.10" stroke-width="1" fill="none">
+    <path d="M60 90 L190 150 L330 100 L450 170 L590 120 L700 70"/>
+    <path d="M190 150 L240 270"/>
+    <path d="M450 170 L520 250"/>
+    <path d="M700 70 L860 110 L1010 60 L1150 120 L1230 80"/>
+    <path d="M860 110 L930 190"/>
+    <path d="M1150 120 L1190 200"/>
+    <path d="M90 560 L230 520 L370 580 L510 530 L640 590"/>
+    <path d="M800 570 L950 540 L1100 590 L1230 540"/>
+  </g>
+  <g fill="#4da3ff" fill-opacity="0.18">
+    <circle cx="60" cy="90" r="3"/><circle cx="190" cy="150" r="4"/><circle cx="330" cy="100" r="3"/>
+    <circle cx="450" cy="170" r="4"/><circle cx="590" cy="120" r="3"/><circle cx="700" cy="70" r="4"/>
+    <circle cx="240" cy="270" r="3"/><circle cx="520" cy="250" r="3"/>
+    <circle cx="860" cy="110" r="3"/><circle cx="1010" cy="60" r="4"/><circle cx="1150" cy="120" r="3"/>
+    <circle cx="1230" cy="80" r="3"/><circle cx="930" cy="190" r="3"/><circle cx="1190" cy="200" r="3"/>
+    <circle cx="90" cy="560" r="3"/><circle cx="230" cy="520" r="4"/><circle cx="370" cy="580" r="3"/>
+    <circle cx="510" cy="530" r="4"/><circle cx="640" cy="590" r="3"/>
+    <circle cx="800" cy="570" r="3"/><circle cx="950" cy="540" r="4"/><circle cx="1100" cy="590" r="3"/>
+    <circle cx="1230" cy="540" r="3"/>
+  </g>
+
+  <!-- text -->
+  <g font-family="'SF Pro Display','Helvetica Neue','Segoe UI',Arial,sans-serif">
+    <circle cx="86" cy="192" r="5" fill="#22c55e"/>
+    <text x="100" y="198" font-size="15" font-weight="600" letter-spacing="3" fill="#22c55e">LIVE TELEMETRY</text>
+    <text x="78" y="292" font-size="92" font-weight="800" letter-spacing="-2" fill="#fafafa">ECU Monitor</text>
+    <text x="80" y="345" font-size="23" font-weight="500" fill="#cbd5e1">Software-Based IoT ECU Monitoring and Fault Alert System</text>
+    <text x="80" y="395" font-size="17" font-weight="600" letter-spacing="2.5" fill="#4da3ff">MQTT  ·  Python  ·  SQLite  ·  Streamlit</text>
+    <rect x="80" y="418" width="64" height="3" rx="1.5" fill="#4da3ff"/>
+  </g>
+
+  <!-- telemetry trace behind / above the car -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M760 330 H770 L778 322 L786 330 H806 L814 336 L826 292 L838 352 L846 330 H880 L892 320 L904 330 H980 L988 322 L996 330 H1016 L1024 336 L1036 292 L1048 352 L1056 330 H1100 L1112 326 L1124 330 H1136"
+          stroke="url(#trace)" stroke-width="3"/>
+    <path d="M1136 330 L1146 262 L1158 370 L1168 330 H1240" stroke="#ef4444" stroke-width="3.5" stroke-opacity="0.35" filter="url(#soft)"/>
+    <path d="M1136 330 L1146 262 L1158 370 L1168 330" stroke="#ef4444" stroke-width="3.5"/>
+    <path d="M1168 330 H1240" stroke="#4da3ff" stroke-width="3" stroke-opacity="0.85"/>
+  </g>
+  <!-- warning marker -->
+  <circle cx="1146" cy="250" r="15" fill="#ef4444" fill-opacity="0.18"/>
+  <circle cx="1146" cy="250" r="7" fill="#ef4444"/>
+  <text x="1170" y="246" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="16" font-weight="700" fill="#fca5a5">P0217</text>
+
+  <!-- car (original side-view silhouette) -->
+  <g transform="translate(690 345)">
+    <ellipse cx="210" cy="148" rx="215" ry="9" fill="#000" fill-opacity="0.35"/>
+    <polygon points="418,70 560,40 560,104 418,98" fill="url(#beam)"/>
+    <g mask="url(#arches)">
+      <path d="M0 100 L0 80 Q0 66 16 62 L86 52 L132 14 Q140 6 152 6 L276 6 Q290 6 300 14 L346 50 L398 58 Q420 62 420 82 L420 108 L0 108 Z"
+            fill="url(#body)" stroke="#4da3ff" stroke-opacity="0.65" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+    <path d="M100 50 L138 20 Q142 16 150 16 L206 16 L206 50 Z" fill="url(#glass)"/>
+    <path d="M216 50 L216 16 L274 16 Q282 16 288 22 L322 50 Z" fill="url(#glass)"/>
+    <path d="M211 16 V82" stroke="#0e1117" stroke-opacity="0.5" stroke-width="2"/>
+    <path d="M150 66 H182 M238 66 H270" stroke="#9fd0ff" stroke-opacity="0.6" stroke-width="3" stroke-linecap="round"/>
+    <rect x="-4" y="70" width="10" height="16" rx="3" fill="#ef4444"/>
+    <rect x="-14" y="94" width="16" height="6" rx="2" fill="#475569"/>
+    <rect x="412" y="68" width="10" height="16" rx="3" fill="#fde68a"/>
+    <!-- wheels -->
+    <g>
+      <circle cx="95" cy="110" r="34" fill="#0b0f16" stroke="#4da3ff" stroke-opacity="0.5" stroke-width="2"/>
+      <circle cx="95" cy="110" r="19" fill="#1a1f2b" stroke="#4da3ff" stroke-width="2"/>
+      <path d="M95 91 V129 M76 110 H114 M82 97 L108 123 M108 97 L82 123" stroke="#4da3ff" stroke-opacity="0.7" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="95" cy="110" r="4" fill="#4da3ff"/>
+    </g>
+    <g>
+      <circle cx="325" cy="110" r="34" fill="#0b0f16" stroke="#4da3ff" stroke-opacity="0.5" stroke-width="2"/>
+      <circle cx="325" cy="110" r="19" fill="#1a1f2b" stroke="#4da3ff" stroke-width="2"/>
+      <path d="M325 91 V129 M306 110 H344 M312 97 L338 123 M338 97 L312 123" stroke="#4da3ff" stroke-opacity="0.7" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="325" cy="110" r="4" fill="#4da3ff"/>
+    </g>
+  </g>
+  <path d="M640 489 H1240" stroke="#4da3ff" stroke-opacity="0.18" stroke-width="2"/>
+</svg>
